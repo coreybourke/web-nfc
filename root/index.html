@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <body>
+
+        <h1>Hello</h1>
+        <input type="text" placeholder="Type something...">
+        <button>Submit</button>
+    </body>
+    <script>
+        const button = document.querySelector("button");
+        button.addEventListener("click", async () => {
+                log("User clicked write button");
+
+                try {
+                    const ndef = new NDEFReader();
+                    await ndef.write("Hello world!");
+                    log("> Message written");
+                } catch (error) {
+                    log("Argh! " + error);
+                }
+        });
+    </script>
+</html>
