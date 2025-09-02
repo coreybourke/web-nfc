@@ -14,9 +14,9 @@
                 try {
                     const ndef = new NDEFReader();
                     await ndef.write("Hello world!");
-                    log("> Message written");
+                    console.log("> Message written");
                 } catch (error) {
-                    log("Argh! " + error);
+                    console.log("Argh! " + error);
                 }
         });
     </script>
